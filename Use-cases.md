@@ -1,6 +1,6 @@
 # Staff stuff
 ## Create new train
-Train can pass throw one station only one time on the route
+Train can pass throw one station only once on the route
 ## Create new station
 ## Show all trains
 ## Show all passengers registered to the train
