@@ -4,3 +4,6 @@ Technologies used:
 * MySQL 8
 * Spring JPA
 * Spring MVC
+
+Futher enchacements:
+* Добавить авторасчет времени между станциями
