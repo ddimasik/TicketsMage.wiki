@@ -7,3 +7,4 @@ Technologies used:
 
 Futher enchacements:
 * Добавить авторасчет времени между станциями
+* Добавить деньги и подключить PCI DSS
