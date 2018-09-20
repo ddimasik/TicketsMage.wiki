@@ -3,4 +3,7 @@
 * JPA Query API http://www.objectdb.com/java/jpa/query/api
 * HTML5 BOOK https://html5book.ru/
 * Lombok https://habr.com/post/345520/
+* Spring Security
+    * https://habr.com/post/203318/
+    * https://howtodoinjava.com/spring-security/login-form-based-spring-3-security-example/
 
