@@ -6,4 +6,4 @@
 * Spring Security
     * https://habr.com/post/203318/
     * https://howtodoinjava.com/spring-security/login-form-based-spring-3-security-example/
-
+* Form validation http://boraji.com/spring-4-mvc-form-validation-example-using-validator-interface
